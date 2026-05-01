@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liver Disease Result</title>
+</head>
+<body>
+
+    <div class="container">
+        <form action="{{ url_for('predict')}}" method="post">
+            <h2 class='container-heading'><span class="heading_font">Liver Disease Prediction</span></h2>
+
+            <br><br><br><br><br><br><br>
+
+            <!-- Result -->
+            <div class="results">
+                {% if prediction == 2 %}
+                    <h1><span class='danger'>Oops! 🙁<br><br>You have LIVER DISEASE <br><br>Please Consult a Doctor.</span></h1>
+                    <img class="gif" src="{{ url_for('static', filename='dr.gif')}}" alt="LIVER Image">
+                    <a href="{{ url_for('consult_doctor') }}" class="contact-btn">Contact a Doctor</a>
+                    <!-- <a href="{{ url_for('consult_doctor') }}">Consult a Doctor</a> -->
+
+                {% elif prediction == 1 %}
+                    <h1><span class='safe'>🤩 Congratulation! 🤩<br><br>You DON'T have LIVER DISEASE.</span></h1>
+                    <p style="font-size: 100px;">😊</p>
+                    <!-- <img class="gif1" src="{{ url_for('static', filename='healthy.webp')}}" alt="Not LIVER Image"> -->
+
+                    <!-- <img class="gif" src="{{ url_for('static', filename='healthy.webp')}}" alt="Healthy Liver"> -->
+                    <a href="{{ url_for('home') }}" class="home-btn">Home</a>
+                {% endif %}
+            </div>
+        </form>
+    </div>
+
+    <div>
+        <br><br><br><br><br><br><br><br><br><br>
+
+        <p class='footer-description'>©2025 liver disease</p>
+    </div>
+
+    <style>
+        /* Background Image */
+        body {
+            background-image: url("https://raw.githubusercontent.com/SagarDhandare/Liver-Disease-Prediction-Project/main/Images/Liver.jpg");
+            height: 100%;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Contact Button */
+        .contact-btn {
+
+            display: inline-block;
+            top: 50px;
+            padding: 10px 20px;
+            background-color: #333;
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            border-radius: 5px;
+
+        }
+
+        .contact-btn:hover {
+            background-color: #575757;
+        }
+        .home-btn {
+            display:inline-block;
+            top: 30px;
+            padding: 10px 20px;
+            background-color: #333;
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+
+        .home-btn:hover {
+            background-color: #575757;
+        }
+
+        /* Heading Font */
+        .container-heading {
+            margin: 0;
+        }
+
+        .heading_font {
+            color: black;
+            font-family: 'Pacifico', cursive;
+            font-size: 50px;
+            font-weight: normal;
+        }
+
+        /* GIF Images */
+        .gif {
+            margin-top: 20px;
+            width: 200px;
+            height: auto;
+        }
+
+        .footer-description {
+            color: #333;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</body>
+</html>

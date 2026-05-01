@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url("{{ url_for('static', filename='images/background.jpg') }}");
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-size: cover;
+            background-attachment: fixed;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            position: relative; /* Ensure the body is the context for absolute positioning */
+        }
+       
+        .form-container {
+            padding: 20px;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            width: 300px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            /* background: rgba(255, 255, 255, 0.518); Optional: Add background color with transparency for better readability */
+        }
+       
+}
+
+        .form-container h2 {
+            margin-bottom: 20px;
+            font-size: 24px;
+            text-align: center;
+            width: 100% ;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+            border: 1px solid wheat;
+            border-radius: 4px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #5cb85c;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #4cae4c;
+        }
+        .form-footer {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 7px;
+            /* width: 100%; */
+            column-gap: 65px;
+        }
+        .form-footer a {
+            text-decoration: none;
+            color: #0ce90c;
+            font-size: 10px;
+        }
+        .form-footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+   
+    <div class="form-container">
+        <h2>Login</h2>
+        <form method="POST" action="{{ url_for('login') }}">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" name="username" required placeholder="username">
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" name="password" required placeholder="password">
+            </div>
+            <button type="submit">Login</button>
+        </form>
+        <div class="form-footer">
+            <a href="{{ url_for('signup') }}">Sign Up</a>
+            <a href="{{ url_for('forgot_password') }}">Forgot Password</a>
+        </div>
+    </div>
+</body>
+</html>

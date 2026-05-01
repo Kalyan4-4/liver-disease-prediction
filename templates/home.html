@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Liver Disease Overview</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: wheat;
+            /* background-color: aqua; */
+            /* background-color: lightpink; */
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+        h1, h2 {
+            text-align: center;
+            color: #333;
+        }
+        .content {
+            /* background-color: #fff; */
+            background-color: aqua;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        .content img {
+            display: block;
+            height: auto;
+            max-width: 100%;
+        
+        }
+        .content p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #333;
+        }
+        nav {
+            background-color: #333;
+            height: 40px;
+            color: #fff;
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .logo {
+            margin-top: -20px;
+            font-size: 24px;
+            font-weight: bold;
+            width: 20px;
+            height: 20px;
+        }
+        .logo img{
+            border-radius: 50%;
+            height: auto;
+            width: 50px;
+            margin-right: 10px;
+
+        }
+      
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="{{ url_for('static', filename='images/livercare.jpg') }}" alt="liver disease" style="width: 40px; height: 40px;">
+        </div>
+    </div>
+        <div>
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('predict') }}">Prediction</a>
+            <a href="{{ url_for('consult_doctor') }}">Consult Doctor</a>
+            <a href="{{ url_for('profile') }}">Profile</a>
+        </div>
+    </nav>
+    <div class="container">
+        <h1>Overview of Liver Disease</h1>
+        <div class="content">
+            <img src="{{ url_for('static', filename='images/liver22.jpg') }}" alt="liver disease">
+</body>
+            <h2>What is Liver Disease?</h2>
+            <p>Liver disease is any disturbance of liver function that causes illness. The liver is responsible for many critical functions within the body and should it become diseased or injured, the loss of those functions can cause significant damage to the body. Liver disease is also referred to as hepatic disease. Liver disease is a broad term that covers all the potential problems that cause the liver to fail to perform its designed functions. Usually, more than 75% or three-quarters of liver tissue needs to be affected before a decrease in function occurs.</p>
+            <h2>Symptoms of Liver Disease</h2>
+            <p>Common symptoms of liver disease include:</p>
+            <ul>
+                <li>Jaundice (yellowing of the skin and eyes)</li>
+                <li>Abdominal pain and swelling</li>
+                <li>Chronic fatigue</li>
+                <li>Nausea or vomiting</li>
+                <li>Loss of appetite</li>
+                <li>Dark urine color</li>
+                <li>Pale stool color</li>
+                <li>Swelling in the legs and ankles</li>
+                <li>Itchy skin</li>
+            </ul>
+            <h2>Precautions for Liver Disease</h2>
+            <p>Here are some precautions you can take to help maintain liver health and prevent liver disease:</p>
+            <ul>
+                <li>Avoid excessive alcohol consumption.</li>
+                <li>Maintain a healthy diet and weight.</li>
+                <li>Exercise regularly.</li>
+                <li>Get vaccinated against hepatitis A and B.</li>
+                <li>Use medications wisely and avoid self-medication.</li>
+                <li>Limit exposure to toxins and chemicals.</li>
+                <li>Practice safe sex to prevent hepatitis infections.</li>
+                <li>Seek regular medical check-ups.</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

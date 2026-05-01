@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consult Doctor</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            /* background-color: #f4f4f4; */
+            background-image: url("https://raw.githubusercontent.com/SagarDhandare/Liver-Disease-Prediction-Project/main/Images/Liver.jpg");
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .home-button {
+            display: block;
+            width: 100px;
+            padding: 10px 20px;
+            background-color: #333;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+        .home-button:hover {
+            background-color: #575757;
+        }
+        .hospital-card {
+            /* background-color: #fff; */
+            background-color: rgba(213, 154, 83, 0.907);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        .hospital-info {
+            margin-bottom: 10px;
+        }
+        .hospital-info strong {
+            font-size: 18px;
+            color: #333;
+        }
+        .hospital-info p {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+        .hospital-link {
+            padding: 10px 20px;
+            background-color: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+        .hospital-link:hover {
+            background-color: #575757;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Consult Doctor</h1>
+        <a href="{{ url_for('home') }}" class="home-button">Home</a>
+        <div class="hospital-card">
+            <div class="hospital-info">
+                <strong>Krishna Gastro & Liver Center</strong>
+                <p>Door No 2 B, House No 29-14-52, Prakasam Road, Suryarao Pet, Vijayawada - 520002 (Near Pushpa Hotel Centre, Opposite Vasan Eye Care Hospital)</p>
+            </div>
+            <a href="https://jsdl.in/DT-619H7URI" class="hospital-link">Visit Hospital</a>
+        </div>
+        <div class="hospital-card">
+            <div class="hospital-info">
+                <strong>Harini Hospitals</strong>
+                <p>Door No 29-14-51, Prakasam Road, Suryarao Pet, Vijayawada - 520002 (Near Pushpa Hotel Centre)</p>
+            </div>
+            <a href="https://jsdl.in/DT-61WGKHZV" class="hospital-link">Visit Hospital</a>
+        </div>
+        <div class="hospital-card">
+            <div class="hospital-info">
+                <strong>Manipal Hospitals</strong>
+                <p>Door No 2 B, NH 5, Tadepalli, Vijayawada - 520012 (Near Kanakadurga Varadhi, Saumya Nagar)</p>
+            </div>
+            <a href="https://jsdl.in/DT-61ILFURK" class="hospital-link">Visit Hospital</a>
+        </div>
+        <div class="hospital-card">
+            <div class="hospital-info">
+                <strong>Ashoka Hospital</strong>
+                <p>4th Floor, Hdfc Bank Building, Nakkala Road, Suryarao Pet, Vijayawada - 520002 (Opp:-Narasimha Naidu Street, Beside Siddhartha Medicals)</p>
+            </div>
+            <a href="https://jsdl.in/DT-61XEIBR9IUU" class="hospital-link">Visit Hospital</a>
+        </div>
+        <div class="hospital-card">
+            <div class="hospital-info">
+                <strong>Dr. Madhu K (Vijaya Super Speciality Hospital)</strong>
+                <p>C/o Vijaya Super Speciality Hospital, Flat 301, 29-26-92A, Boyapativari Street, Suryarao Pet, Vijayawada - 520002 (Near Swati Press)</p>
+            </div>
+            <a href="https://jsdl.in/DT-61AQA2QY2I6" class="hospital-link">Visit Hospital</a>
+        </div>
+        <div class="hospital-card">
+            <div class="hospital-info">
+                <strong>Mohan Rao Memorial Super Speciality Hospital</strong>
+                <p>Dr Seeta Rama Rao Mamidi, Main Road, Kondapalli, Krishna - 521228 (Near Post Office)</p>
+            </div>
+            <a href="https://jsdl.in/DT-99NWG3BG" class="hospital-link">Visit Hospital</a>
+        </div>
+        <div class="hospital-card">
+            <div class="hospital-info">
+                <strong>Aditya Polyclinic & Diagnostic Centre (Veena Hospital)</strong>
+                <p>JMJ School Road, NH-5 Road, Kaza, Guntur - 522508 (Opp Nagarjuna University Main Gate)</p>
+            </div>
+            <a href="https://jsdl.in/DT-99J8MRND6XR" class="hospital-link">Visit Hospital</a>
+        </div>
+        <div class="hospital-card">
+            <div class="hospital-info">
+                <strong>Sree Prathima Super Speciality Hospitals</strong>
+                <p>Door No 2b, 1st Lane, Kotha Peta, Guntur - 522001 (Near Manipuram Bridge, Ramireddy Thota)</p>
+            </div>
+            <a href="https://jsdl.in/DT-99AMIY2EAAQ" class="hospital-link">Visit Hospital</a>
+        </div>
+        <div class="hospital-card">
+            <div class="hospital-info">
+                <strong>Positive Homeopathy</strong>
+                <p>Door No 12-291, Kothapeta Main Road, Kotha Peta, Guntur - 522001 (Above Shivadurga Medical Shop)</p>
+            </div>
+            <a href="https://jsdl.in/DT-99EIE2UYEAY" class="hospital-link">Visit Hospital</a>
+        </div>
+        <div class="hospital-card">
+            <div class="hospital-info">
+                <strong>Maxcare Sai Tirumala Super Speciality Hospital</strong>
+                <p>2b, Main Road, Narasaraopet Bazar, Narasaraopet - 522601 (OPP DOCTOR VOGURI KOTAIAH HOSPITAL)</p>
+            </div>
+            <a href="https://jsdl.in/DT-99SG1BGQYYH" class="hospital-link">Visit Hospital</a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liver Prediction Model</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        /* Background Image */
+        body {
+            background-image: url("https://raw.githubusercontent.com/SagarDhandare/Liver-Disease-Prediction-Project/main/Images/Liver.jpg");
+            height: 100%;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Heading Font */
+        .container-heading {
+            margin: 0;
+        }
+
+        .heading_font {
+            color: black;
+            font-family: 'Pacifico', cursive;
+            font-size: 50px;
+            font-weight: normal;
+        }
+
+        /* Form Container */
+        .ml-container {
+            background: rgba(255, 255, 255, 0.8);
+            padding: 20px;
+            border-radius: 15px;
+            max-width: 500px;
+            width: 90%;
+            margin-top: 20px;
+        }
+
+        /* Input Box Styling */
+        input {
+            border-radius: 14px;
+            height: 25px;
+            width: 90%;
+            font-size: 20px;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        /* Submit Button */
+        #sub {
+            width: 120px;
+            height: 43px;
+            text-align: center;
+            border-radius: 14px;
+            font-size: 18px;
+            cursor: pointer;
+            background-color: #28a745;
+            color: white;
+            border: none;
+        }
+
+        #sub:hover {
+            background-color: #218838;
+        }
+
+        /* Footer */
+        .footer-description {
+            margin-top: 20px;
+            font-size: 14px;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2 class='container-heading'><span class="heading_font">Liver Disease Prediction</span></h2>
+    </div>
+
+    <div class="ml-container">
+        <form action="{{ url_for('predict') }}" method="POST">
+            <h3>Age</h3>
+            <input name="Age" placeholder="in Years" required>
+
+            <h3>Gender</h3>
+            <input name="Gender" placeholder="Male = 1, Female = 0" required>
+
+            <h3>Total Bilirubin</h3>
+            <input name="Total_Bilirubin" placeholder="Total Bilirubin" required>
+
+            <h3>Alkaline Phosphotase</h3>
+            <input name="Alkaline_Phosphotase" placeholder="Alkaline Phosphotase" required>
+
+            <h3>Alamine Aminotransferase</h3>
+            <input name="Alamine_Aminotransferase" placeholder="Alamine Aminotransferase" required>
+
+            <h3>Aspartate Aminotransferase</h3>
+            <input name="Aspartate_Aminotransferase" placeholder="Aspartate Aminotransferase" required>
+
+            <h3>Total Proteins</h3>
+            <input id="seventh" name="Total_Protiens" placeholder="Total Proteins" required>
+            
+            <h3>Albumin</h3>
+            <input name="Albumin" placeholder="Albumin" required>
+
+            <h3>Albumin and Globulin Ratio</h3>
+            <input name="Albumin_and_Globulin_Ratio" placeholder="Albumin and Globulin Ratio" required>
+
+            <br><br>
+            <button id="sub" type="submit">Submit</button>
+        </form>
+        <p class='footer-description'>©2025 Liver Disease</p>
+    </div>
+</body>
+
+</html>
